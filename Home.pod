@@ -1,0 +1,31 @@
+Python is a widely used general-purpose, high level programming language. It was initally designed by guido van rossum in 1991 and developed by python software foundation it was mainly developed for emphasis on code readability and its syntax allows program's to express concepts in fewer line of code.
+python is a programmimg language that lets you work quickly system more efficiently.
+There are two major python versions:-
+python 2 and python 3
+why to use python 
+python is object oriented and procedural(reuse) structure support such as polymorphism,operation overloading and multiple inheritence.
+Indentation is one of the greatest feature in python
+if (2>1)                         if(2>1)
+print('2 is greater')            ___print('2 is greater')
+Its free (open source)
+downloading python and installing python is free and easy.
+example 1:1
+
+print("Hello World!")
+
+# This code does the same thing, only it is longer:
+
+ready = True
+if ready:
+    print("Hello World!")
+
+example2.2
+
+num1 = 1.5
+num2 = 6.3
+
+# Add two numbers
+sum = num1 + num2
+
+# Display the sum
+print('The sum of {0} and {1} is {2}'.format(num1, num2, sum)).
